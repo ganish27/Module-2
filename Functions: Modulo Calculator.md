@@ -11,9 +11,18 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
+```
+def result(a, b):
+    modulo_value = a % b
+    return modulo_value
 
-Add code Here
+a=int(input())
+b=int(input())
+print("modulo is", result(a, b))
+```
 
 ## Output
+<img width="662" height="311" alt="530337209-27cff632-6d6c-4b9a-bad7-3984329c8ec6" src="https://github.com/user-attachments/assets/e388b52b-83b9-4e6e-aa0c-f90d400fd49d" />
 
 ## Result
+The program to return two values modulo is successful.
